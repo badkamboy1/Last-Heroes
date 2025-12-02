@@ -1,0 +1,658 @@
+{
+    "frames": [
+        {
+            "filename": "shadow_idle_1",
+            "frame": {
+                "w": 32,
+                "h": 32,
+                "x": 1,
+                "y": 1
+            },
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            }
+        },
+        {
+            "filename": "shadow_idle_2",
+            "frame": {
+                "w": 32,
+                "h": 32,
+                "x": 34,
+                "y": 1
+            },
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            }
+        },
+        {
+            "filename": "shadow_idle_3",
+            "frame": {
+                "w": 32,
+                "h": 32,
+                "x": 1,
+                "y": 34
+            },
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            }
+        },
+        {
+            "filename": "shadow_idle_4",
+            "frame": {
+                "w": 32,
+                "h": 32,
+                "x": 34,
+                "y": 34
+            },
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            }
+        },
+        {
+            "filename": "shadow_jump_1",
+            "frame": {
+                "w": 32,
+                "h": 32,
+                "x": 67,
+                "y": 1
+            },
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            }
+        },
+        {
+            "filename": "shadow_jump_2",
+            "frame": {
+                "w": 32,
+                "h": 32,
+                "x": 67,
+                "y": 34
+            },
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            }
+        },
+        {
+            "filename": "shadow_jump_3",
+            "frame": {
+                "w": 32,
+                "h": 32,
+                "x": 1,
+                "y": 67
+            },
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            }
+        },
+        {
+            "filename": "shadow_jump_4",
+            "frame": {
+                "w": 32,
+                "h": 32,
+                "x": 34,
+                "y": 67
+            },
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            }
+        },
+        {
+            "filename": "shadow_jump_5",
+            "frame": {
+                "w": 32,
+                "h": 32,
+                "x": 67,
+                "y": 67
+            },
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            }
+        },
+        {
+            "filename": "shadow_jump_6",
+            "frame": {
+                "w": 32,
+                "h": 32,
+                "x": 100,
+                "y": 1
+            },
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            }
+        },
+        {
+            "filename": "shadow_jump_7",
+            "frame": {
+                "w": 32,
+                "h": 32,
+                "x": 100,
+                "y": 34
+            },
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            }
+        },
+        {
+            "filename": "shadow_jump_8",
+            "frame": {
+                "w": 32,
+                "h": 32,
+                "x": 100,
+                "y": 67
+            },
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            }
+        },
+        {
+            "filename": "shadow_run_1",
+            "frame": {
+                "w": 32,
+                "h": 32,
+                "x": 1,
+                "y": 100
+            },
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            }
+        },
+        {
+            "filename": "shadow_run_2",
+            "frame": {
+                "w": 32,
+                "h": 32,
+                "x": 34,
+                "y": 100
+            },
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            }
+        },
+        {
+            "filename": "shadow_run_3",
+            "frame": {
+                "w": 32,
+                "h": 32,
+                "x": 67,
+                "y": 100
+            },
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            }
+        },
+        {
+            "filename": "shadow_run_4",
+            "frame": {
+                "w": 32,
+                "h": 32,
+                "x": 100,
+                "y": 100
+            },
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            }
+        },
+        {
+            "filename": "shadow_run_5",
+            "frame": {
+                "w": 32,
+                "h": 32,
+                "x": 133,
+                "y": 1
+            },
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            }
+        },
+        {
+            "filename": "shadow_run_6",
+            "frame": {
+                "w": 32,
+                "h": 32,
+                "x": 133,
+                "y": 34
+            },
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            }
+        },
+        {
+            "filename": "shadow_run_7",
+            "frame": {
+                "w": 32,
+                "h": 32,
+                "x": 133,
+                "y": 67
+            },
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            }
+        },
+        {
+            "filename": "shadow_run_8",
+            "frame": {
+                "w": 32,
+                "h": 32,
+                "x": 133,
+                "y": 100
+            },
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            }
+        },
+        {
+            "filename": "shadow_walk_1",
+            "frame": {
+                "w": 32,
+                "h": 32,
+                "x": 1,
+                "y": 133
+            },
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            }
+        },
+        {
+            "filename": "shadow_walk_2",
+            "frame": {
+                "w": 32,
+                "h": 32,
+                "x": 34,
+                "y": 133
+            },
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            }
+        },
+        {
+            "filename": "shadow_walk_3",
+            "frame": {
+                "w": 32,
+                "h": 32,
+                "x": 67,
+                "y": 133
+            },
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            }
+        },
+        {
+            "filename": "shadow_walk_4",
+            "frame": {
+                "w": 32,
+                "h": 32,
+                "x": 100,
+                "y": 133
+            },
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            }
+        },
+        {
+            "filename": "shadow_attack_1",
+            "frame": {
+                "w": 32,
+                "h": 32,
+                "x": 133,
+                "y": 133
+            },
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            }
+        },
+        {
+            "filename": "shadow_attack_2",
+            "frame": {
+                "w": 32,
+                "h": 32,
+                "x": 166,
+                "y": 1
+            },
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            }
+        },
+        {
+            "filename": "shadow_attack_3",
+            "frame": {
+                "w": 32,
+                "h": 32,
+                "x": 166,
+                "y": 34
+            },
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            }
+        },
+        {
+            "filename": "shadow_attack_4",
+            "frame": {
+                "w": 32,
+                "h": 32,
+                "x": 166,
+                "y": 67
+            },
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            }
+        },
+        {
+            "filename": "shadow_attack_5",
+            "frame": {
+                "w": 32,
+                "h": 32,
+                "x": 166,
+                "y": 100
+            },
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            }
+        },
+        {
+            "filename": "shadow_attack_6",
+            "frame": {
+                "w": 32,
+                "h": 32,
+                "x": 166,
+                "y": 133
+            },
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            }
+        },
+        {
+            "filename": "shadow_attack_7",
+            "frame": {
+                "w": 32,
+                "h": 32,
+                "x": 1,
+                "y": 166
+            },
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            }
+        },
+        {
+            "filename": "shadow_attack_8",
+            "frame": {
+                "w": 32,
+                "h": 32,
+                "x": 34,
+                "y": 166
+            },
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            }
+        },
+        {
+            "filename": "shadow_crouch_1",
+            "frame": {
+                "w": 32,
+                "h": 32,
+                "x": 67,
+                "y": 166
+            },
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            }
+        },
+        {
+            "filename": "shadow_crouch_2",
+            "frame": {
+                "w": 32,
+                "h": 32,
+                "x": 100,
+                "y": 166
+            },
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            }
+        },
+        {
+            "filename": "shadow_crouch_3",
+            "frame": {
+                "w": 32,
+                "h": 32,
+                "x": 133,
+                "y": 166
+            },
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            }
+        },
+        {
+            "filename": "shadow_crouch_4",
+            "frame": {
+                "w": 32,
+                "h": 32,
+                "x": 166,
+                "y": 166
+            },
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            }
+        },
+        {
+            "filename": "shadow_crouch_5",
+            "frame": {
+                "w": 32,
+                "h": 32,
+                "x": 199,
+                "y": 1
+            },
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            }
+        },
+        {
+            "filename": "shadow_crouch_6",
+            "frame": {
+                "w": 32,
+                "h": 32,
+                "x": 199,
+                "y": 34
+            },
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            }
+        },
+        {
+            "filename": "shadow_dead_1",
+            "frame": {
+                "w": 32,
+                "h": 32,
+                "x": 199,
+                "y": 67
+            },
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            }
+        },
+        {
+            "filename": "shadow_dead_2",
+            "frame": {
+                "w": 32,
+                "h": 32,
+                "x": 199,
+                "y": 100
+            },
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            }
+        },
+        {
+            "filename": "shadow_dead_3",
+            "frame": {
+                "w": 32,
+                "h": 32,
+                "x": 199,
+                "y": 133
+            },
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            }
+        },
+        {
+            "filename": "shadow_dead_4",
+            "frame": {
+                "w": 32,
+                "h": 32,
+                "x": 199,
+                "y": 166
+            },
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            }
+        },
+        {
+            "filename": "shadow_dead_5",
+            "frame": {
+                "w": 32,
+                "h": 32,
+                "x": 1,
+                "y": 199
+            },
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            }
+        },
+        {
+            "filename": "shadow_dead_6",
+            "frame": {
+                "w": 32,
+                "h": 32,
+                "x": 34,
+                "y": 199
+            },
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            }
+        },
+        {
+            "filename": "shadow_dead_7",
+            "frame": {
+                "w": 32,
+                "h": 32,
+                "x": 67,
+                "y": 199
+            },
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            }
+        },
+        {
+            "filename": "shadow_dead_8",
+            "frame": {
+                "w": 32,
+                "h": 32,
+                "x": 100,
+                "y": 199
+            },
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            }
+        },
+        {
+            "filename": "shadow_disappear_1",
+            "frame": {
+                "w": 32,
+                "h": 32,
+                "x": 133,
+                "y": 199
+            },
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            }
+        },
+        {
+            "filename": "shadow_disappear_2",
+            "frame": {
+                "w": 32,
+                "h": 32,
+                "x": 166,
+                "y": 199
+            },
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            }
+        },
+        {
+            "filename": "shadow_disappear_3",
+            "frame": {
+                "w": 32,
+                "h": 32,
+                "x": 199,
+                "y": 199
+            },
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            }
+        },
+        {
+            "filename": "shadow_disappear_4",
+            "frame": {
+                "w": 32,
+                "h": 32,
+                "x": 232,
+                "y": 1
+            },
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            }
+        }
+    ],
+    "meta": {
+        "description": "Atlas generado con Atlas Packer Gamma V2",
+        "web": "https://gammafp.github.io/atlas-packer-phaser/"
+    }
+}

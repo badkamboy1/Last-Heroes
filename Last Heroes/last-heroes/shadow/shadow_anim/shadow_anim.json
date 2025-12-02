@@ -1,0 +1,268 @@
+{
+    "anims": [
+        {
+            "key": "shadow_disappear",
+            "type": "frames",
+            "repeat": -1,
+            "frameRate": 4,
+            "frames": [
+                {
+                    "key": "shadow",
+                    "frame": "shadow_disappear_1"
+                },
+                {
+                    "key": "shadow",
+                    "frame": "shadow_disappear_2"
+                },
+                {
+                    "key": "shadow",
+                    "frame": "shadow_disappear_3"
+                },
+                {
+                    "key": "shadow",
+                    "frame": "shadow_disappear_4"
+                }
+            ]
+        },
+        {
+            "key": "shadow_dead",
+            "type": "frames",
+            "repeat": -1,
+            "frameRate": 7,
+            "frames": [
+                {
+                    "key": "shadow",
+                    "frame": "shadow_dead_1"
+                },
+                {
+                    "key": "shadow",
+                    "frame": "shadow_dead_2"
+                },
+                {
+                    "key": "shadow",
+                    "frame": "shadow_dead_3"
+                },
+                {
+                    "key": "shadow",
+                    "frame": "shadow_dead_4"
+                },
+                {
+                    "key": "shadow",
+                    "frame": "shadow_dead_5"
+                },
+                {
+                    "key": "shadow",
+                    "frame": "shadow_dead_6"
+                },
+                {
+                    "key": "shadow",
+                    "frame": "shadow_dead_7"
+                },
+                {
+                    "key": "shadow",
+                    "frame": "shadow_dead_8"
+                }
+            ]
+        },
+        {
+            "key": "shadow_crouch",
+            "type": "frames",
+            "repeat": -1,
+            "frameRate": 6,
+            "frames": [
+                {
+                    "key": "shadow",
+                    "frame": "shadow_crouch_1"
+                },
+                {
+                    "key": "shadow",
+                    "frame": "shadow_crouch_2"
+                },
+                {
+                    "key": "shadow",
+                    "frame": "shadow_crouch_3"
+                },
+                {
+                    "key": "shadow",
+                    "frame": "shadow_crouch_4"
+                },
+                {
+                    "key": "shadow",
+                    "frame": "shadow_crouch_5"
+                },
+                {
+                    "key": "shadow",
+                    "frame": "shadow_crouch_6"
+                }
+            ]
+        },
+        {
+            "key": "shadow_attack",
+            "type": "frames",
+            "repeat": -1,
+            "frameRate": 12,
+            "frames": [
+                {
+                    "key": "shadow",
+                    "frame": "shadow_attack_1"
+                },
+                {
+                    "key": "shadow",
+                    "frame": "shadow_attack_2"
+                },
+                {
+                    "key": "shadow",
+                    "frame": "shadow_attack_3"
+                },
+                {
+                    "key": "shadow",
+                    "frame": "shadow_attack_4"
+                },
+                {
+                    "key": "shadow",
+                    "frame": "shadow_attack_5"
+                },
+                {
+                    "key": "shadow",
+                    "frame": "shadow_attack_6"
+                },
+                {
+                    "key": "shadow",
+                    "frame": "shadow_attack_7"
+                },
+                {
+                    "key": "shadow",
+                    "frame": "shadow_attack_8"
+                }
+            ]
+        },
+        {
+            "key": "shadow_walk",
+            "type": "frames",
+            "repeat": -1,
+            "frameRate": 8,
+            "frames": [
+                {
+                    "key": "shadow",
+                    "frame": "shadow_walk_1"
+                },
+                {
+                    "key": "shadow",
+                    "frame": "shadow_walk_2"
+                },
+                {
+                    "key": "shadow",
+                    "frame": "shadow_walk_3"
+                },
+                {
+                    "key": "shadow",
+                    "frame": "shadow_walk_4"
+                }
+            ]
+        },
+        {
+            "key": "shadow_run",
+            "type": "frames",
+            "repeat": -1,
+            "frameRate": 8,
+            "frames": [
+                {
+                    "key": "shadow",
+                    "frame": "shadow_run_1"
+                },
+                {
+                    "key": "shadow",
+                    "frame": "shadow_run_2"
+                },
+                {
+                    "key": "shadow",
+                    "frame": "shadow_run_3"
+                },
+                {
+                    "key": "shadow",
+                    "frame": "shadow_run_4"
+                },
+                {
+                    "key": "shadow",
+                    "frame": "shadow_run_5"
+                },
+                {
+                    "key": "shadow",
+                    "frame": "shadow_run_6"
+                },
+                {
+                    "key": "shadow",
+                    "frame": "shadow_run_7"
+                },
+                {
+                    "key": "shadow",
+                    "frame": "shadow_run_8"
+                }
+            ]
+        },
+        {
+            "key": "shadow_jump",
+            "type": "frames",
+            "repeat": -1,
+            "frameRate": 9,
+            "frames": [
+                {
+                    "key": "shadow",
+                    "frame": "shadow_jump_1"
+                },
+                {
+                    "key": "shadow",
+                    "frame": "shadow_jump_2"
+                },
+                {
+                    "key": "shadow",
+                    "frame": "shadow_jump_3"
+                },
+                {
+                    "key": "shadow",
+                    "frame": "shadow_jump_4"
+                },
+                {
+                    "key": "shadow",
+                    "frame": "shadow_jump_5"
+                },
+                {
+                    "key": "shadow",
+                    "frame": "shadow_jump_6"
+                },
+                {
+                    "key": "shadow",
+                    "frame": "shadow_jump_7"
+                },
+                {
+                    "key": "shadow",
+                    "frame": "shadow_jump_8"
+                }
+            ]
+        },
+        {
+            "key": "shadow_idle",
+            "type": "frames",
+            "repeat": -1,
+            "frameRate": 6,
+            "frames": [
+                {
+                    "key": "shadow",
+                    "frame": "shadow_idle_1"
+                },
+                {
+                    "key": "shadow",
+                    "frame": "shadow_idle_2"
+                },
+                {
+                    "key": "shadow",
+                    "frame": "shadow_idle_3"
+                },
+                {
+                    "key": "shadow",
+                    "frame": "shadow_idle_4"
+                }
+            ]
+        }
+    ]
+}
